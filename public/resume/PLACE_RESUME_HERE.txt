@@ -1,9 +1,0 @@
-Place the resume PDF in this folder using this exact filename:
-
-Ragul_G_Junior_Cloud_Engineer_Resume.pdf
-
-The Resume button in the site header downloads:
-
-/resume/Ragul_G_Junior_Cloud_Engineer_Resume.pdf
-
-This note is only a placement guide. It is safe to delete after the PDF is added.
