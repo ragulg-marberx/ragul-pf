@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" fill="none">
+  <rect width="1200" height="630" fill="#050816"/>
+  <g opacity="0.45" stroke="#3B82F6" stroke-opacity="0.35">
+    <path d="M0 80H1200M0 160H1200M0 240H1200M0 320H1200M0 400H1200M0 480H1200M0 560H1200"/>
+    <path d="M80 0V630M160 0V630M240 0V630M320 0V630M400 0V630M480 0V630M560 0V630M640 0V630M720 0V630M800 0V630M880 0V630M960 0V630M1040 0V630M1120 0V630"/>
+  </g>
+  <circle cx="980" cy="180" r="180" fill="#3B82F6" fill-opacity="0.18"/>
+  <circle cx="860" cy="260" r="90" fill="#22D3EE" fill-opacity="0.16"/>
+  <circle cx="1040" cy="300" r="46" fill="#0B1120" stroke="#22D3EE"/>
+  <circle cx="900" cy="120" r="18" fill="#22D3EE"/>
+  <path d="M760 250H1120" stroke="#22D3EE" stroke-opacity="0.7"/>
+  <path d="M980 80V340" stroke="#3B82F6" stroke-opacity="0.7"/>
+  <text x="80" y="230" fill="#22D3EE" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="22" letter-spacing="6">JUNIOR CLOUD ENGINEER</text>
+  <text x="80" y="330" fill="#F8FAFC" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="84" font-weight="700">Ragul G</text>
+  <text x="80" y="400" fill="#94A3B8" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="32">AWS · Linux · Cloud Networking · IAM · DevOps</text>
+  <text x="80" y="520" fill="#F8FAFC" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="20" letter-spacing="3">COIMBATORE</text>
+</svg>
